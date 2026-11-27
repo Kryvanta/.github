@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="0.55" stop-color="#312e81"/>
+      <stop offset="1" stop-color="#0e7490"/>
+    </linearGradient>
+    <linearGradient id="t" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#93c5fd"/>
+      <stop offset="1" stop-color="#c4b5fd"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="220" rx="20" fill="url(#bg)"/>
+  <circle cx="780" cy="40" r="90" fill="#ffffff" opacity="0.05"/>
+  <circle cx="860" cy="190" r="60" fill="#ffffff" opacity="0.06"/>
+  <g transform="translate(60,48)">
+    <rect width="150" height="100" rx="10" fill="#0b1020" stroke="#93c5fd" stroke-width="3"/>
+    <rect x="12" y="14" width="64" height="40" rx="5" fill="#3b82f6" opacity="0.9"/>
+    <rect x="60" y="34" width="64" height="40" rx="5" fill="#a78bfa" opacity="0.9"/>
+    <rect x="0" y="86" width="150" height="14" rx="4" fill="#1e293b"/>
+    <rect x="55" y="104" width="40" height="8" rx="3" fill="#475569"/>
+  </g>
+  <text x="250" y="105" font-family="Helvetica, Arial, sans-serif" font-size="64" font-weight="800" fill="url(#t)">Kryvanta</text>
+  <text x="252" y="145" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#e2e8f0">Desktop mode for the phone in your pocket</text>
+</svg>
