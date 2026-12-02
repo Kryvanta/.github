@@ -5,44 +5,43 @@
 <p align="center">
   <img src="https://img.shields.io/badge/iOS-iDesk-0A84FF?style=for-the-badge&logo=apple&logoColor=white" alt="iDesk">
   <img src="https://img.shields.io/badge/Android-Olyvexis-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Olyvexis">
-  <img src="https://img.shields.io/badge/License-GPL--3.0-8B5CF6?style=for-the-badge" alt="GPL-3.0">
-  <img src="https://img.shields.io/badge/No_root-No_PC-F59E0B?style=for-the-badge" alt="No root, no PC">
+  <img src="https://img.shields.io/badge/USB_Mirror-Mirrovex-F97316?style=for-the-badge&logo=apple&logoColor=white" alt="Mirrovex">
+  <img src="https://img.shields.io/badge/Virtual_Mac-Trilith-6366F1?style=for-the-badge&logo=android&logoColor=white" alt="Trilith">
+  <img src="https://img.shields.io/badge/License-AGPL--3.0-8B5CF6?style=for-the-badge" alt="AGPL-3.0">
 </p>
 
-**Desktop mode for the phone in your pocket.** We build open-source tools that turn a phone into a full desktop on a
-monitor, a TV or a laptop: movable windows, a taskbar, and the phone itself as the trackpad and keyboard.
+**Open-source system tools for iPhone and Android.** Kryvanta builds desktop environments, low-latency USB screen mirroring, and system virtualization tools for mobile devices.
 
-[🇻🇳 Tiếng Việt](#-tiếng-việt)
+[Tiếng Việt](#tiếng-việt)
 
-## 🚀 Projects
+## Projects
 
 | Project | Platform | What it does |
 | --- | --- | --- |
-| 🍎 [**iDesk**](https://github.com/itshieuk/iDesk) | iPhone / iPad (iOS 17+) | Desktop with windows, browser, files, widgets, and iOS apps from IPA files in windows. |
-| 🤖 [**Olyvexis**](https://github.com/Kryvanta/Olyvexis) | Android 11+ | Per-window virtual displays on any ROM, over USB-C / HDMI or Wi-Fi to a browser. Needs [Shizuku](https://shizuku.rikka.app/). |
+| [**iDesk**](https://github.com/Kryvanta/iDesk) | iPhone / iPad (iOS 17+) | Desktop mode on a monitor, TV or laptop with movable windows, browser, files, widgets, and iOS apps from IPA files in windows. |
+| [**Olyvexis**](https://github.com/Kryvanta/Olyvexis) | Android 11+ | Desktop mode with per-window virtual displays on any ROM, over USB-C / HDMI or Wi-Fi to a browser. Uses [Shizuku](https://shizuku.rikka.app/). |
+| [**Mirrovex**](https://github.com/Kryvanta/Mirrovex) | Windows / macOS + iPhone (iOS 27+) | Mirror and control an iPhone over USB at up to 60 fps, with 1:1 mouse and keyboard mapping for mobile games. |
+| [**Trilith**](https://github.com/Kryvanta/Trilith) | Android 10+ (ARM64) | Run a virtual Mac (macOS Sequoia) on an Android phone using an ARM64 JIT, virtual Mac devices, and a Metal-to-SPIR-V Vulkan renderer. |
 
-The two are sister projects: same desktop look, same shortcuts (Spotlight, snap layouts, workspaces, clipboard history,
-sticky notes, widgets).
+## Principles
 
-## ✨ Principles
+- **Open source**: every repository is licensed under [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html).
+- **No root, no jailbreak**: designed around standard device interfaces without modifying the host OS.
+- **Lean**: focused codebases where no feature stays unless it is used.
 
-- 🔓 **Open source**: everything is licensed under [GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.html).
-- 📱 **No root, no PC**: set up on the phone itself.
-- 🪶 **Lean**: no feature stays unless it is used.
-
-💬 Bug reports and ideas are welcome as issues in each repository.
+Bug reports and ideas are welcome as issues in each repository.
 
 ---
 
-## 🇻🇳 Tiếng Việt
+## Tiếng Việt
 
-**Chế độ desktop cho chiếc điện thoại trong túi bạn.** Kryvanta làm các công cụ mã nguồn mở biến điện thoại thành một
-desktop đầy đủ trên màn hình, TV hoặc laptop: cửa sổ di chuyển được, thanh tác vụ, còn điện thoại là trackpad và bàn phím.
+**Bộ công cụ hệ thống mã nguồn mở cho iPhone và Android.** Kryvanta phát triển môi trường desktop, phản chiếu màn hình độ trễ thấp qua USB và công cụ ảo hóa hệ thống trên thiết bị di động.
 
 | Dự án | Nền tảng | Chức năng |
 | --- | --- | --- |
-| 🍎 [**iDesk**](https://github.com/itshieuk/iDesk) | iPhone / iPad (iOS 17+) | Desktop có cửa sổ, trình duyệt, tệp, widget và app iOS từ file IPA chạy trong cửa sổ. |
-| 🤖 [**Olyvexis**](https://github.com/Kryvanta/Olyvexis) | Android 11+ | Màn hình ảo cho từng cửa sổ trên mọi ROM, qua cáp USB-C / HDMI hoặc Wi-Fi tới trình duyệt. Cần [Shizuku](https://shizuku.rikka.app/). |
+| [**iDesk**](https://github.com/Kryvanta/iDesk) | iPhone / iPad (iOS 17+) | Chế độ desktop trên màn hình ngoài, TV hoặc laptop với cửa sổ, trình duyệt, tệp, widget và app iOS từ file IPA chạy trong cửa sổ. |
+| [**Olyvexis**](https://github.com/Kryvanta/Olyvexis) | Android 11+ | Chế độ desktop tạo màn hình ảo cho từng cửa sổ trên mọi ROM, qua cáp USB-C / HDMI hoặc Wi-Fi tới trình duyệt. Dùng [Shizuku](https://shizuku.rikka.app/). |
+| [**Mirrovex**](https://github.com/Kryvanta/Mirrovex) | Windows / macOS + iPhone (iOS 27+) | Phản chiếu và điều khiển iPhone qua cáp USB tới 60 fps, hỗ trợ ánh xạ chuột và bàn phím 1:1 cho game di động. |
+| [**Trilith**](https://github.com/Kryvanta/Trilith) | Android 10+ (ARM64) | Chạy máy ảo Mac (macOS Sequoia) trên điện thoại Android bằng bộ dịch JIT ARM64, phần cứng Mac ảo và trình dựng hình Metal sang SPIR-V trên Vulkan. |
 
-Hai dự án là chị em: cùng giao diện và phím tắt. Đều dùng giấy phép [GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.html),
-không cần root, không cần máy tính. Góp ý và báo lỗi qua issue của từng repo.
+Tất cả dự án đều phát hành theo giấy phép [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html), không cần root hay jailbreak. Góp ý và báo lỗi qua mục Issues của từng kho mã nguồn.
