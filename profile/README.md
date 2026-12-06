@@ -16,12 +16,18 @@
 
 ## Projects
 
-| Project | Platform | What it does |
-| --- | --- | --- |
-| [**iDesk**](https://github.com/Kryvanta/iDesk) | iPhone / iPad (iOS 17+) | Desktop mode on a monitor, TV or laptop with movable windows, browser, files, widgets, and iOS apps from IPA files in windows. |
-| [**Olyvexis**](https://github.com/Kryvanta/Olyvexis) | Android 11+ | Desktop mode with per-window virtual displays on any ROM, over USB-C / HDMI or Wi-Fi to a browser. Uses [Shizuku](https://shizuku.rikka.app/). |
-| [**Mirrovex**](https://github.com/Kryvanta/Mirrovex) | Windows / macOS + iPhone (iOS 27+) / Android | Mirror and control an iPhone (up to 60 fps USB with 1:1 mouse and keyboard game mapping) or Android (ADB mirroring and touch input). |
-| [**Trilith**](https://github.com/Kryvanta/Trilith) | Android 10+ (ARM64) | Run a virtual Mac (macOS Sequoia) on an Android phone using an ARM64 JIT, virtual Mac devices, and a Metal-to-SPIR-V Vulkan renderer. |
+| Project | Platform | Latest | What it does |
+| --- | --- | --- | --- |
+| [**iDesk**](https://github.com/Kryvanta/iDesk) | iPhone / iPad (iOS 17+) | `v0.7.0` | Desktop mode on HDMI, AirPlay or a laptop browser (Laptop Mode 2.0 with H.264 60 fps VideoToolbox streaming, QR code, Bonjour, file drop, and clipboard sync), SFTP remote file manager, saved workspace layouts, SSH profiles, and iOS apps from IPA files. |
+| [**Olyvexis**](https://github.com/Kryvanta/Olyvexis) | Android 11+ | `v0.3.0` | Desktop mode with 4 virtual workspaces, saved presets, per-app DPI, and Web Client 2.0 (QR code, mDNS, file drop, and two-way clipboard sync) over USB-C / HDMI or Wi-Fi. Uses [Shizuku](https://shizuku.rikka.app/). |
+| [**Mirrovex**](https://github.com/Kryvanta/Mirrovex) | Windows / macOS + iPhone (iOS 27+) / Android | `v0.3.0` | Mirror and control iPhone (60 fps USB) and Android Engine 2.0 (`app_process` 60 fps H.264, 5-finger multi-touch, foldable rotation, wireless ADB), PNG/MP4 capture, ADS scaling, and Kryvanta USB Link to Olyvexis. |
+| [**Trilith**](https://github.com/Kryvanta/Trilith) | Android 10+ (ARM64) | `v0.2.0` | Run macOS Sequoia on Android using an ARM64 JIT, Vulkan shader translation (`libair2spv.so`), AAudio sound, `http://10.0.2.4/` WebDAV file sharing & clipboard bridge, performance profiles, and 48 C thermal guard. |
+
+## Ecosystem Workflows
+
+- **Mirrovex + Olyvexis (Kryvanta Link)**: plug an Android phone via USB and launch Olyvexis Web Client directly at `http://127.0.0.1:8765` from Mirrovex Settings.
+- **iDesk & Olyvexis Laptop Mode 2.0**: scan a QR code or pick the device via Bonjour / mDNS in a browser to mirror the phone desktop, drag-and-drop files, and sync clipboard text.
+- **Diagnostics across apps**: one-tap diagnostic reports in iDesk, Mirrovex, and Trilith include runtime versions, GPU/decoder info, and logs for fast issue reporting.
 
 | iDesk | Olyvexis |
 | --- | --- |
@@ -43,11 +49,17 @@ Bug reports and ideas are welcome as issues in each repository.
 
 **Bộ công cụ hệ thống mã nguồn mở cho iPhone và Android.** Kryvanta phát triển môi trường desktop, phản chiếu màn hình độ trễ thấp qua USB và công cụ ảo hóa hệ thống trên thiết bị di động.
 
-| Dự án | Nền tảng | Chức năng |
-| --- | --- | --- |
-| [**iDesk**](https://github.com/Kryvanta/iDesk) | iPhone / iPad (iOS 17+) | Chế độ desktop trên màn hình ngoài, TV hoặc laptop với cửa sổ, trình duyệt, tệp, widget và app iOS từ file IPA chạy trong cửa sổ. |
-| [**Olyvexis**](https://github.com/Kryvanta/Olyvexis) | Android 11+ | Chế độ desktop tạo màn hình ảo cho từng cửa sổ trên mọi ROM, qua cáp USB-C / HDMI hoặc Wi-Fi tới trình duyệt. Dùng [Shizuku](https://shizuku.rikka.app/). |
-| [**Mirrovex**](https://github.com/Kryvanta/Mirrovex) | Windows / macOS + iPhone (iOS 27+) / Android | Phản chiếu và điều khiển iPhone (tới 60 fps qua USB, ánh xạ chuột và bàn phím 1:1 cho game) hoặc Android (phản chiếu và chạm qua ADB). |
-| [**Trilith**](https://github.com/Kryvanta/Trilith) | Android 10+ (ARM64) | Chạy máy ảo Mac (macOS Sequoia) trên điện thoại Android bằng bộ dịch JIT ARM64, phần cứng Mac ảo và trình dựng hình Metal sang SPIR-V trên Vulkan. |
+| Dự án | Nền tảng | Mới nhất | Chức năng |
+| --- | --- | --- | --- |
+| [**iDesk**](https://github.com/Kryvanta/iDesk) | iPhone / iPad (iOS 17+) | `v0.7.0` | Chế độ desktop qua HDMI, AirPlay hoặc trình duyệt laptop (Laptop Mode 2.0 truyền H.264 60 fps phần cứng, mã QR, Bonjour, kéo thả tệp và đồng bộ clipboard), trình quản lý tệp SFTP, lưu bố cục workspace, lưu SSH host và chạy app iOS từ IPA. |
+| [**Olyvexis**](https://github.com/Kryvanta/Olyvexis) | Android 11+ | `v0.3.0` | Chế độ desktop với 4 workspace ảo, preset bố cục, DPI riêng từng app và Web Client 2.0 (mã QR, mDNS, kéo thả tệp, clipboard hai chiều) qua USB-C / HDMI hoặc Wi-Fi. Dùng [Shizuku](https://shizuku.rikka.app/). |
+| [**Mirrovex**](https://github.com/Kryvanta/Mirrovex) | Windows / macOS + iPhone (iOS 27+) / Android | `v0.3.0` | Phản chiếu và điều khiển iPhone (USB 60 fps) lẫn Android Engine 2.0 (`app_process` H.264 60 fps, đa điểm 5 ngón, hỗ trợ máy gập, ADB Wi-Fi), chụp PNG / quay MP4, ADS scale và Liên kết USB tới Olyvexis. |
+| [**Trilith**](https://github.com/Kryvanta/Trilith) | Android 10+ (ARM64) | `v0.2.0` | Chạy macOS Sequoia trên Android bằng JIT ARM64, dịch shader Vulkan (`libair2spv.so`), âm thanh AAudio, chia sẻ tệp WebDAV `http://10.0.2.4/` và clipboard hai chiều, cấu hình hiệu năng cùng bảo vệ quá nhiệt 48 C. |
+
+## Liên kết hệ sinh thái
+
+- **Mirrovex + Olyvexis (Kryvanta Link)**: cắm Android qua cáp USB và mở thẳng Olyvexis Web Client tại `http://127.0.0.1:8765` ngay trong Cài đặt của Mirrovex.
+- **iDesk & Olyvexis Laptop Mode 2.0**: quét mã QR hoặc tìm qua Bonjour / mDNS trên trình duyệt để điều khiển desktop điện thoại, kéo thả tệp và đồng bộ clipboard.
+- **Chẩn đoán đồng bộ**: các ứng dụng đều có nút sao chép thông tin chẩn đoán kèm cấu hình thiết bị, GPU và nhật ký để gửi báo lỗi nhanh.
 
 Tất cả dự án đều phát hành theo giấy phép [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html), không cần root hay jailbreak. Góp ý và báo lỗi qua mục Issues của từng kho mã nguồn.
