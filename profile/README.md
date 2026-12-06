@@ -25,7 +25,7 @@
 | [**Mirrovex**](https://github.com/Kryvanta/Mirrovex) | Windows / macOS + iPhone (iOS 27+) / Android | `v0.3.1` | Mirror and control iPhone (60 fps USB) and Android Engine 2.0 (`app_process` 60 fps H.264, 5-finger multi-touch, foldable rotation, wireless ADB), PNG/MP4 capture, ADS scaling, and Kryvanta USB Link to Olyvexis. |
 | [**Trilith**](https://github.com/Kryvanta/Trilith) | Android 10+ (ARM64) | `v0.2.1` | Run macOS Sequoia on Android using an ARM64 JIT, Vulkan shader translation (`libair2spv.so`), AAudio sound, `http://10.0.2.4/` WebDAV file sharing & clipboard bridge, performance profiles, and 48 C thermal guard. |
 | [**Lunixis**](https://github.com/Kryvanta/Lunixis) | Android 10+ (ARM64) | `v0.1.0` | Run Ubuntu and Alpine Linux on Android via PRoot or Root Chroot with an embedded Xlorie X11 server, XFCE4 desktop, Turnip + Zink GPU acceleration, multi-tab PTY terminal, PulseAudio TCP sound, external displays, and 1-tap Shizuku Phantom Process Killer protection. |
-| [**Virexon**](https://github.com/Kryvanta/Virexon) | Android 8.0+ (ARM64) | `v0.1.0` | Run Windows apps and 3D games (Proton ARM64EC + Mesa Turnip + DXVK) plus hybrid Root/Non-Root Windows 10/11 ARM64 VMs powered by QEMU AArch64 (`KVM` / `TCG`), EDK2 UEFI, RFB/VNC viewer, qcow2 snapshots, and external displays. |
+| [**Virexon**](https://github.com/Kryvanta/Virexon) | Android 8.0+ (ARM64) | `v0.1.1` | Run Windows apps and 3D games (Proton ARM64EC + Mesa Turnip + DXVK) plus hybrid Root/Non-Root Windows 10/11 ARM64 VMs powered by QEMU AArch64 (`KVM` / `TCG`), EDK2 UEFI, RFB/VNC viewer, qcow2 snapshots, and external displays. |
 
 ## Ecosystem Workflows
 
@@ -60,7 +60,7 @@ Bug reports and ideas are welcome as issues in each repository.
 | [**Mirrovex**](https://github.com/Kryvanta/Mirrovex) | Windows / macOS + iPhone (iOS 27+) / Android | `v0.3.1` | Phản chiếu và điều khiển iPhone (USB 60 fps) lẫn Android Engine 2.0 (`app_process` H.264 60 fps, đa điểm 5 ngón, hỗ trợ máy gập, ADB Wi-Fi), chụp PNG / quay MP4, ADS scale và Liên kết USB tới Olyvexis. |
 | [**Trilith**](https://github.com/Kryvanta/Trilith) | Android 10+ (ARM64) | `v0.2.1` | Chạy macOS Sequoia trên Android bằng JIT ARM64, dịch shader Vulkan (`libair2spv.so`), âm thanh AAudio, chia sẻ tệp WebDAV `http://10.0.2.4/` và clipboard hai chiều, cấu hình hiệu năng cùng bảo vệ quá nhiệt 48 C. |
 | [**Lunixis**](https://github.com/Kryvanta/Lunixis) | Android 10+ (ARM64) | `v0.1.0` | Chạy Ubuntu và Alpine Linux trên Android qua PRoot hoặc Chroot với Xlorie X11 tích hợp, desktop XFCE4, tăng tốc GPU Turnip + Zink, terminal PTY đa tab, âm thanh PulseAudio TCP, xuất màn hình ngoài và tắt Phantom Process Killer bằng Shizuku/Root. |
-| [**Virexon**](https://github.com/Kryvanta/Virexon) | Android 8.0+ (ARM64) | `v0.1.0` | Chạy ứng dụng/game Windows (Proton ARM64EC + Mesa Turnip + DXVK) và máy ảo Windows 10/11 ARM64 Hybrid Root/Non-Root với QEMU AArch64 (`KVM` / `TCG`), EDK2 UEFI, viewer RFB/VNC, snapshot `qcow2` và xuất màn hình ngoài. |
+| [**Virexon**](https://github.com/Kryvanta/Virexon) | Android 8.0+ (ARM64) | `v0.1.1` | Chạy ứng dụng/game Windows (Proton ARM64EC + Mesa Turnip + DXVK) và máy ảo Windows 10/11 ARM64 Hybrid Root/Non-Root với QEMU AArch64 (`KVM` / `TCG`), EDK2 UEFI, viewer RFB/VNC, snapshot `qcow2` và xuất màn hình ngoài. |
 
 ## Liên kết hệ sinh thái
 
