@@ -20,7 +20,7 @@
 | --- | --- | --- |
 | [**iDesk**](https://github.com/Kryvanta/iDesk) | iPhone / iPad (iOS 17+) | Desktop mode on a monitor, TV or laptop with movable windows, browser, files, widgets, and iOS apps from IPA files in windows. |
 | [**Olyvexis**](https://github.com/Kryvanta/Olyvexis) | Android 11+ | Desktop mode with per-window virtual displays on any ROM, over USB-C / HDMI or Wi-Fi to a browser. Uses [Shizuku](https://shizuku.rikka.app/). |
-| [**Mirrovex**](https://github.com/Kryvanta/Mirrovex) | Windows / macOS + iPhone (iOS 27+) | Mirror and control an iPhone over USB at up to 60 fps, with 1:1 mouse and keyboard mapping for mobile games. |
+| [**Mirrovex**](https://github.com/Kryvanta/Mirrovex) | Windows / macOS + iPhone (iOS 27+) / Android | Mirror and control an iPhone (up to 60 fps USB with 1:1 mouse and keyboard game mapping) or Android (ADB mirroring and touch input). |
 | [**Trilith**](https://github.com/Kryvanta/Trilith) | Android 10+ (ARM64) | Run a virtual Mac (macOS Sequoia) on an Android phone using an ARM64 JIT, virtual Mac devices, and a Metal-to-SPIR-V Vulkan renderer. |
 
 | iDesk | Olyvexis |
@@ -47,7 +47,7 @@ Bug reports and ideas are welcome as issues in each repository.
 | --- | --- | --- |
 | [**iDesk**](https://github.com/Kryvanta/iDesk) | iPhone / iPad (iOS 17+) | Chế độ desktop trên màn hình ngoài, TV hoặc laptop với cửa sổ, trình duyệt, tệp, widget và app iOS từ file IPA chạy trong cửa sổ. |
 | [**Olyvexis**](https://github.com/Kryvanta/Olyvexis) | Android 11+ | Chế độ desktop tạo màn hình ảo cho từng cửa sổ trên mọi ROM, qua cáp USB-C / HDMI hoặc Wi-Fi tới trình duyệt. Dùng [Shizuku](https://shizuku.rikka.app/). |
-| [**Mirrovex**](https://github.com/Kryvanta/Mirrovex) | Windows / macOS + iPhone (iOS 27+) | Phản chiếu và điều khiển iPhone qua cáp USB tới 60 fps, hỗ trợ ánh xạ chuột và bàn phím 1:1 cho game di động. |
+| [**Mirrovex**](https://github.com/Kryvanta/Mirrovex) | Windows / macOS + iPhone (iOS 27+) / Android | Phản chiếu và điều khiển iPhone (tới 60 fps qua USB, ánh xạ chuột và bàn phím 1:1 cho game) hoặc Android (phản chiếu và chạm qua ADB). |
 | [**Trilith**](https://github.com/Kryvanta/Trilith) | Android 10+ (ARM64) | Chạy máy ảo Mac (macOS Sequoia) trên điện thoại Android bằng bộ dịch JIT ARM64, phần cứng Mac ảo và trình dựng hình Metal sang SPIR-V trên Vulkan. |
 
 Tất cả dự án đều phát hành theo giấy phép [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html), không cần root hay jailbreak. Góp ý và báo lỗi qua mục Issues của từng kho mã nguồn.
