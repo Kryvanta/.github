@@ -23,6 +23,12 @@
 | [**Mirrovex**](https://github.com/Kryvanta/Mirrovex) | Windows / macOS + iPhone (iOS 27+) | Mirror and control an iPhone over USB at up to 60 fps, with 1:1 mouse and keyboard mapping for mobile games. |
 | [**Trilith**](https://github.com/Kryvanta/Trilith) | Android 10+ (ARM64) | Run a virtual Mac (macOS Sequoia) on an Android phone using an ARM64 JIT, virtual Mac devices, and a Metal-to-SPIR-V Vulkan renderer. |
 
+| iDesk | Olyvexis |
+| --- | --- |
+| ![iDesk desktop mode on iOS](https://raw.githubusercontent.com/Kryvanta/iDesk/main/docs/screenshots/desktop-browser.jpg) | ![Olyvexis desktop mode on Android](https://raw.githubusercontent.com/Kryvanta/Olyvexis/main/docs/screenshots/desktop.jpg) |
+| **Mirrovex** | **Trilith** |
+| ![Mirrovex USB mirroring and key editor](https://raw.githubusercontent.com/Kryvanta/Mirrovex/main/docs/screenshots/key-editor.jpg) | ![Trilith macOS Sequoia on Android](https://raw.githubusercontent.com/Kryvanta/Trilith/main/docs/screenshots/macos-desktop.jpg) |
+
 ## Principles
 
 - **Open source**: every repository is licensed under [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html).
