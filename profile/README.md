@@ -18,10 +18,10 @@
 
 | Project | Platform | Summary |
 | --- | --- | --- |
-| [**iDesk**](https://github.com/Kryvanta/iDesk) | iPhone / iPad (iOS 17+) | Desktop mode over HDMI, AirPlay, or Laptop Mode with windowed IPA apps. |
-| [**Olyvexis**](https://github.com/Kryvanta/Olyvexis) | Android 11+ | Windowed Android desktop over USB-C/HDMI or Wi-Fi with phone trackpad. |
-| [**Mirrovex**](https://github.com/Kryvanta/Mirrovex) | Windows / macOS | 60 fps USB mirroring, Game mode, and capture for iOS/Android. |
-| [**Lunixis**](https://github.com/Kryvanta/Lunixis) | Android 10+ (ARM64) | Linux on Android via PRoot/Chroot with embedded X11, Turnip + Zink, and PTY terminal. |
+| [**iDesk**](https://github.com/Kryvanta/iDesk) | iPhone / iPad (iOS 17+) | Desktop mode over HDMI, AirPlay, or Laptop Mode with windowed IPA apps, SFTP Finder, and Continuity. |
+| [**Olyvexis**](https://github.com/Kryvanta/Olyvexis) | Android 11+ | Windowed Android desktop with Virtual Workspaces, Mission Control, WebCodecs streaming, and Continuity. |
+| [**Mirrovex**](https://github.com/Kryvanta/Mirrovex) | Windows / macOS | Engine 3.0 GPU YUV 60 fps USB mirroring, USB audio, auto-profile Game mode, and Continuity Hub. |
+| [**Lunixis**](https://github.com/Kryvanta/Lunixis) | Android 10+ (ARM64) | Linux workstation on Android with 1-Click App Store, Box64/Wine/Turnip gaming stack, and Continuity Hub. |
 
 ## Screenshots
 
@@ -37,9 +37,9 @@
 
 | Dự án | Nền tảng | Tóm tắt |
 | --- | --- | --- |
-| [**iDesk**](https://github.com/Kryvanta/iDesk) | iPhone / iPad (iOS 17+) | Desktop mode qua HDMI, AirPlay hoặc Laptop Mode, chạy IPA app dạng cửa sổ. |
-| [**Olyvexis**](https://github.com/Kryvanta/Olyvexis) | Android 11+ | Android desktop đa cửa sổ qua USB-C/HDMI hoặc Wi-Fi, kèm phone trackpad. |
-| [**Mirrovex**](https://github.com/Kryvanta/Mirrovex) | Windows / macOS | USB mirroring 60 fps, Game mode và quay màn hình cho iOS/Android. |
-| [**Lunixis**](https://github.com/Kryvanta/Lunixis) | Android 10+ (ARM64) | Chạy Linux trên Android qua PRoot/Chroot kèm X11, Turnip + Zink và PTY terminal. |
+| [**iDesk**](https://github.com/Kryvanta/iDesk) | iPhone / iPad (iOS 17+) | Desktop mode qua HDMI, AirPlay hoặc Laptop Mode, hỗ trợ IPA dạng cửa sổ, SFTP Finder và Continuity. |
+| [**Olyvexis**](https://github.com/Kryvanta/Olyvexis) | Android 11+ | Android desktop đa cửa sổ với Virtual Workspaces, Mission Control, WebCodecs và Continuity. |
+| [**Mirrovex**](https://github.com/Kryvanta/Mirrovex) | Windows / macOS | Engine 3.0 GPU YUV 60 fps, âm thanh USB, tự đổi profile Game mode và Continuity Hub. |
+| [**Lunixis**](https://github.com/Kryvanta/Lunixis) | Android 10+ (ARM64) | Linux workstation trên Android với App Store 1 chạm, gói gaming Box64/Wine/Turnip và Continuity Hub. |
 
 Licensed under [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html).
